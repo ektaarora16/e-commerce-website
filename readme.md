@@ -1,7 +1,3 @@
-That's great\! To make the README file more extensive, I'll dive deeper into the architecture, detailed API usage, data modeling, and setup specifics.
-
-Here is the expanded, professional, and presentable README for your FastAPI E-commerce API.
-
 # 🚀 E-commerce API Backend: A FastAPI & SQLAlchemy Project
 
 ## 🌟 Project Overview
