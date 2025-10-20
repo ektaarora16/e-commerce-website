@@ -2,6 +2,14 @@
 
 A high-performance, feature-complete backend API for a modern e-commerce application. Built with **FastAPI** and **SQLAlchemy**, this project provides a scalable foundation for handling core retail operations, user management, and secure transactions.
 
+API endpoints: 
+
+<img width="1902" height="927" alt="image" src="https://github.com/user-attachments/assets/83537d6b-88b3-4f4a-9681-221fcf1aa75e" />
+
+<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/106277a9-1283-457a-8ee7-9e13a9881470" />
+
+<img width="1903" height="942" alt="image" src="https://github.com/user-attachments/assets/1c7a326c-126e-4015-97c7-cf045d5f4f21" />
+
 -----
 
 ## ✨ Key Features
@@ -169,13 +177,7 @@ A quick reference for the major functionalities implemented:
 | **coupons** | `POST` | `/coupons/` | Create a new discount coupon. | Admin |
 | **reviews** | `POST` | `/reviews/` | Submit a review/rating for a product. | User |
 
-API endpoints: 
 
-<img width="1902" height="927" alt="image" src="https://github.com/user-attachments/assets/83537d6b-88b3-4f4a-9681-221fcf1aa75e" />
-
-<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/106277a9-1283-457a-8ee7-9e13a9881470" />
-
-<img width="1903" height="942" alt="image" src="https://github.com/user-attachments/assets/1c7a326c-126e-4015-97c7-cf045d5f4f21" />
 
 
 
